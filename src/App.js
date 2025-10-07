@@ -5,9 +5,12 @@ import Button from "./components/Button";
 
 import "./style.css";
 
+import CounterComponent from "./components/CounterComponent";
+
 const App = ()=>{
   return (
     <div className="todo-container">
+      <CounterComponent />
       <Header title ="ToDoie App"/>
       <ToDoItem  text = "Eat" />
       <ToDoItem  text = "Code"/>
