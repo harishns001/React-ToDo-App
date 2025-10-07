@@ -1,11 +1,11 @@
 import React from "react";
 
-const ToDoItem = () => {
+const ToDoItem = (props) => {
     return(
         <li className="todo-item">
             <span>
-            <input type="checkbox" />
-            <span className="todo-item-text">Eat</span>
+            {props.completed? <></> : <input type="checkbox" />}
+            <span className="todo-item-text">{props.text}</span>
             </span>
             <p>...</p>
             

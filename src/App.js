@@ -8,12 +8,12 @@ import "./style.css";
 const App = ()=>{
   return (
     <div className="todo-container">
-      <Header />
-      <ToDoItem />
-      <ToDoItem />
-      <ToDoItem />
-      <ToDoItem />
-      <ToDoItem />
+      <Header title ="ToDoie App"/>
+      <ToDoItem  text = "Eat" />
+      <ToDoItem  text = "Code"/>
+      <ToDoItem text = "Play"/>
+      <ToDoItem text = "Study"/>
+      <ToDoItem text = "Sleep Again!"/>
       <Button />
     </div>
   )
